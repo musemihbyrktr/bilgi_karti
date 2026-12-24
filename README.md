@@ -110,10 +110,4 @@ bilgi_karti/
 
 ## AI Kullanımı
 
-Bu projenin geliştirilme sürecinde yapay zekâ araçlarından **kod inceleme, hata ayıklama ve dokümantasyon desteği** amacıyla yararlanılmıştır:
-
-- **CSS Hata Ayıklama ve Düzenleme:** `style.css` dosyasındaki seçici yazım hatalarının tespiti, renk paletinin uyumlu hâle getirilmesi ve ders kapsamına uygun (Flexbox kullanmadan) kutu hizalamalarının düzenlenmesi.
-- **PHP Kontrol ve Hata Giderme:** `kelimeler.php` ve `cümleler.php` dosyalarındaki dizi sınırı (`Undefined array key`) hatasının giderilmesi, test bitiş ekranlarının eklenmesi ve ders müfredatına uygun şekilde sadeleştirilmesi.
-- **Dokümantasyon:** `README.md` dosyasının kod yapısına uygun olarak hazırlanması.
-
-Tüm kodlar ders notları kapsamında incelenmiş, test edilmiş ve anlaşılarak projeye entegre edilmiştir.
+Bu projenin geliştirilme sürecinde dosyaların temel yapısı ve yazabildiğim kısımlar tarafımdan oluşturulmuş, takıldığım noktalarda ve kalan düzenlemelerde Antigravity'den destek alınarak proje tamamlanmıştır.
