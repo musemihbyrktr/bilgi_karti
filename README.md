@@ -1,6 +1,6 @@
 # İngilizce Bilgi Kartları
 
-HTML5, CSS3 ve PHP kullanılarak geliştirilmiş etkileşimli **İngilizce Bilgi Kartları** web uygulamasıdır. Kullanıcılar iki farklı çalışma modunda (**Kelime Çalışması** ve **Cümle Tamamlama**) pratik yapabilir, anlık olarak doğru cevap sayılarını takip edebilir ve test sonunda skorlarını görüntüleyip yeniden başlayabilir.
+HTML5, CSS ve PHP kullanılarak geliştirilmiş etkileşimli **İngilizce Bilgi Kartları** web uygulamasıdır. Kullanıcılar iki farklı çalışma modunda (**Kelime Çalışması** ve **Cümle Tamamlama**) pratik yapabilir, anlık olarak doğru cevap sayılarını takip edebilir ve test sonunda skorlarını görüntüleyip yeniden başlayabilir.
 
 ---
 
@@ -81,8 +81,8 @@ bilgi_karti/
 ## Kullanılan Teknolojiler
 
 - **HTML5** (Semantik etiketler, formlar, radyo ve metin girişleri)
-- **CSS3** (Harici stil dosyası, sınıf/alt öğe/grup seçicileri, `:hover` sözde sınıfı, kutu modeli)
-- **PHP 8** (Diziler, iç içe diziler, `for` döngüsü, `if/else`, `isset()`, `count()`, `$_POST`)
+- **CSS** (Harici stil dosyası, sınıf/alt öğe/grup seçicileri, `:hover` sözde sınıfı, kutu modeli)
+- **PHP** (Diziler, iç içe diziler, `for` döngüsü, `if/else`, `isset()`, `count()`, `$_POST`)
 
 ---
 
