@@ -80,7 +80,7 @@ main {
 }
 
 .kart-metin {
-    min-height: 84px;
+    min-height: 92px;
     padding-bottom: 4px;
 }
 
@@ -191,11 +191,13 @@ main {
     line-height: 1.2;
 }
 
-.uyari {
+.uyari,
+.bölüm .uyari {
     display: inline-block;
     background-color: #fff1cc;
     color: #80621b;
     padding: 6px 12px;
+    border-radius: 10px;
     font-size: 13px;
 }
 

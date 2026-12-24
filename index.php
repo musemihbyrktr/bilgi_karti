@@ -17,7 +17,7 @@
             <h2>Kelime çalışması</h2>
             <div class="kart-metin">
                 <p>İngilizce kelimelerin Türkçe anlamlarını öğren.</p>
-                <p>(Lütfen kelimelerin ilk harflerini büyük harf ile yazınız!)</p>
+                <p class="uyari">(Lütfen kelimelerin ilk harflerini büyük harf ile yazınız!)</p>
             </div>
             <a href="kelimeler.php">Çalışmaya başla</a>
         </section>
