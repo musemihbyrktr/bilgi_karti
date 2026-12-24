@@ -1,0 +1,286 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f8f9f4;
+    color: #1b2e2c;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.üst-alan {
+    background-color: #0a6965;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 30px;
+}
+
+.üst-alan h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0 0 10px;
+}
+
+.üst-alan p {
+    color: #e6f2ef;
+    font-size: 18px;
+    margin: 0;
+}
+
+main {
+    padding: 30px;
+}
+
+.bölüm {
+    background-color: #fdfcfa;
+    border: 1px solid #bed2c9;
+    padding: 30px;
+    margin: 10px;
+    text-align: center;
+    border-radius: 12px;
+    width: 38%;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.bölüm h2 {
+    color: #0c3c3a;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0 0 16px;
+}
+
+.bölüm p {
+    color: #1b2e2c;
+    font-size: 16px;
+    margin: 0 0 16px;
+}
+
+.bölüm a,
+.cümle-kart a {
+    display: inline-block;
+    background-color: #0a6b64;
+    color: #ffffff;
+    padding: 13px 40px;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.bölüm a:hover,
+.cümle-kart a:hover {
+    background-color: #085650;
+}
+
+.ana-sayfa {
+    text-align: center;
+}
+
+.ana-sayfa .bölüm {
+    min-height: 215px;
+}
+
+.kart-metin {
+    min-height: 84px;
+    padding-bottom: 4px;
+}
+
+.kelime-karti {
+    max-width: 650px;
+    margin: 5px auto 20px;
+    text-align: center;
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.kelime-karti h2 {
+    color: #0c3c3a;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.kelime-karti input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #bed2c9;
+    border-radius: 8px;
+    margin-top: 10px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.kelime-karti button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+    margin-bottom: 18px;
+    background-color: #0a6b64;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.kelime-karti button:hover {
+    background-color: #085650;
+}
+
+.kelime-kapsayıcı {
+    max-width: 1000px;
+    margin: 5px auto;
+    padding: 10px 20px;
+    background-color: #f8f9f4;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.kelime-sayaci {
+    font-size: 15px;
+    color: #54706c;
+    font-weight: bold;
+}
+
+.dogru {
+    display: inline-block;
+    background-color: #d8f3e5;
+    color: #16794b;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.yanlis {
+    display: inline-block;
+    background-color: #fce5df;
+    color: #a83b2c;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.puan-alani {
+    width: 100%;
+    text-align: right;
+    margin-bottom: -24px;
+}
+
+.puan-kutusu {
+    display: inline-block;
+    background-color: #f8f9f4;
+    border: 1px solid #bed2c9;
+    padding: 5px 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.puan-kutusu h3 {
+    margin: 0;
+    color: #0c3c3a;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.puan-kutusu p {
+    margin: 2px 0 0;
+    color: #54706c;
+    font-size: 11px;
+    line-height: 1.2;
+}
+
+.uyari {
+    display: inline-block;
+    background-color: #fff1cc;
+    color: #80621b;
+    padding: 6px 12px;
+    font-size: 13px;
+}
+
+.cümle-alani {
+    padding: 10px 30px;
+}
+
+.cümle-kart {
+    max-width: 700px;
+    margin: 5px auto 10px;
+    padding: 20px 28px;
+    background-color: #fdfcfa;
+    border: 1px solid #bed2c9;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.kart-ust {
+    text-align: center;
+}
+
+.kart-ust h2 {
+    color: #0c3c3a;
+    font-weight: bold;
+    margin: 0 0 8px;
+}
+
+.kart-ust span {
+    display: inline-block;
+    background-color: #d8eee4;
+    color: #0a6965;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.cümle-kart h1 {
+    color: #0c3c3a;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 16px 0 18px;
+}
+
+.cümle-kart a {
+    padding: 10px 28px;
+    font-size: 15px;
+    margin-top: 8px;
+}
+
+.secenekler {
+    text-align: left;
+}
+
+.secenek {
+    display: block;
+    background-color: #f8f9f4;
+    border: 1px solid #bed2c9;
+    border-radius: 10px;
+    padding: 10px 14px;
+    margin-bottom: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.secenek input {
+    margin-right: 10px;
+    accent-color: #0a6b64;
+}
+
+.kontrol-buton,
+.sonraki-buton {
+    display: block;
+    margin: 14px 0 12px auto;
+    padding: 10px 26px;
+    background-color: #0a6b64;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.kontrol-buton:hover,
+.sonraki-buton:hover {
+    background-color: #085650;
+}
