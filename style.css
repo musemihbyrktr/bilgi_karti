@@ -191,8 +191,7 @@ main {
     line-height: 1.2;
 }
 
-.uyari,
-.bölüm .uyari {
+p.uyari {
     display: inline-block;
     background-color: #fff1cc;
     color: #80621b;
