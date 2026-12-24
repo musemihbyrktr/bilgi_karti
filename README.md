@@ -110,7 +110,7 @@ bilgi_karti/
 
 ## AI Kullanımı
 
-Bu projenin geliştirilme sürecinde dosyaların temel yapısı ve yazabildiğim kısımlar tarafımdan oluşturulmuş, takıldığım noktalarda ve kalan düzenlemelerde Antigravity'den destek alınarak proje tamamlanmıştır.
+Bu projenin geliştirilme sürecinde dosyaların temel yapısı ve yazabildiğim kısımlar tarafımdan oluşturulmuş, takıldığım noktalarda, hataları giderme ve kalan düzenlemelerde Antigravity'den destek alınarak proje tamamlanmıştır.
 
 Tüm kodlar ders notları kapsamında incelenmiş, elimizden geldiğince ders PDF'lerinin dışına çıkılmamaya özen gösterilmiştir; bu kodlar test edilip anlaşılarak projeye entegre edilmiştir.
 
