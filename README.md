@@ -74,7 +74,7 @@ bilgi_karti/
 | Butonlar ve vurgu rengi | `#0a6b64` (hover: `#085650`) |
 | Doğru / Yanlış / Uyarı rozetleri | `#d8f3e5` / `#fce5df` / `#fff1cc` |
 
-- **Yerleşim Yaklaşımı:** Flexbox kullanılmadan temel kutu modeli (`display: inline-block`, `vertical-align: top`, `text-align`, `margin`, `padding`, `min-height`, `max-width`) ile tüm sayfalar sade ve tek ekrana sığacak şekilde konumlandırılmıştır.
+- **Yerleşim Yaklaşımı:** Flexbox kullanılmadan temel kutu modeli (`display: inline-block`, `vertical-align: top`, `text-align`, `margin`, `padding`, `min-height`, `max-width`) ile tüm sayfalar sade ve düzenli şekilde konumlandırılmıştır.
 
 ---
 
@@ -110,7 +110,7 @@ bilgi_karti/
 
 ## AI Kullanımı
 
-Bu projenin geliştirilme sürecinde dosyaların temel yapısı ve yazabildiğim kısımlar tarafımdan oluşturulmuş, takıldığım noktalarda, hataları giderme ve kalan düzenlemelerde Antigravity'den destek alınarak proje tamamlanmıştır.
+Bu projenin geliştirilme sürecinde dosyaların temel yapısı ve yazabildiğim kısımlar tarafımdan oluşturulmuş, takıldığım noktalarda ve hataları giderme gibi kalan düzenlemelerde Antigravity'den destek alınarak proje tamamlanmıştır.
 
 Tüm kodlar ders notları kapsamında incelenmiş, elimizden geldiğince ders PDF'lerinin dışına çıkılmamaya özen gösterilmiştir; bu kodlar test edilip anlaşılarak projeye entegre edilmiştir.
 
