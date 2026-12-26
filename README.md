@@ -9,7 +9,7 @@ HTML5, CSS ve PHP kullanılarak geliştirilmiş etkileşimli **İngilizce Bilgi 
 - **Ana Sayfa (`index.php`):** Kelime Çalışması ve Cümle Tamamlama modüllerine yönlendiren çift kartlı giriş ekranı.
 - **Kelime Çalışması (`kelimeler.php`):** 32 İngilizce kelimenin Türkçe anlamını yazılı olarak sınayan, doğru/yanlış geri bildirimi veren, skor tutan ve 32. kelimeden sonra bitiş ekranı sunan modül.
 - **Cümle Tamamlama (`cümleler.php`):** 10 adet çoktan seçmeli (A, B, C) boşluk doldurma sorusu, anlık puan takibi, yanlış cevapta doğru seçeneği gösterme ve test tamamlama ekranı.
-- **Tutarlı Tasarım (`style.css`):** Tüm sayfalara ortak bağlanan tek harici CSS dosyası, petrol yeşili ve kırık beyaz renk paleti, Flexbox kullanmadan temel kutu modeliyle sade yerleşim.
+- **Tutarlı Tasarım (`style.css`):** Tüm sayfalara ortak bağlanan tek harici CSS dosyası, petrol yeşili ve kırık beyaz renk paleti ile sade ve düzenli yerleşim.
 
 ---
 
@@ -74,7 +74,7 @@ bilgi_karti/
 | Butonlar ve vurgu rengi | `#0a6b64` (hover: `#085650`) |
 | Doğru / Yanlış / Uyarı rozetleri | `#d8f3e5` / `#fce5df` / `#fff1cc` |
 
-- **Yerleşim Yaklaşımı:** Flexbox kullanılmadan temel kutu modeli (`display: inline-block`, `vertical-align: top`, `text-align`, `margin`, `padding`, `min-height`, `max-width`) ile tüm sayfalar sade ve düzenli şekilde konumlandırılmıştır.
+- **Yerleşim Yaklaşımı:** Temel CSS özellikleri (`display: inline-block`, `vertical-align: top`, `text-align`, `margin`, `padding`, `min-height`, `max-width`) ile tüm sayfalar sade ve düzenli şekilde konumlandırılmıştır.
 
 ---
 
