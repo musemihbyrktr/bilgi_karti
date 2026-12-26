@@ -81,9 +81,11 @@ if(isset($_POST["sonraki"])){
 }
 $mesaj="";
 $kontrolEdildi=false;
-if (isset($_POST["cevap"]) && $_POST["cevap"] != "" && $sira < count($ingilizce)) {
+if (isset($_POST["cevap"]) && trim($_POST["cevap"]) != "" && $sira < count($ingilizce)) {
     $kontrolEdildi=true;
-    if($_POST["cevap"]==$turkce[$sira]){
+    $girilen = str_replace("İ", "i", trim($_POST["cevap"]));
+    $dogru = str_replace("İ", "i", $turkce[$sira]);
+    if(mb_strtolower($girilen) == mb_strtolower($dogru)){
         $mesaj="Doğru cevap";
         $sonucsinifi="dogru";
         $dogruSayisi++;

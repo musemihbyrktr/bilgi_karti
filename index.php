@@ -15,17 +15,12 @@
     <main class="ana-sayfa">
         <section class="bölüm">
             <h2>Kelime çalışması</h2>
-            <div class="kart-metin">
-                <p>İngilizce kelimelerin Türkçe anlamlarını öğren.</p>
-                <p class="uyari">(Lütfen kelimelerin ilk harflerini büyük harf ile yazınız!)</p>
-            </div>
+            <p>İngilizce kelimelerin Türkçe anlamlarını öğren.</p>
             <a href="kelimeler.php">Çalışmaya başla</a>
         </section>
         <section class="bölüm">
             <h2>Cümle tamamlama</h2>
-            <div class="kart-metin">
-                <p>Eksik kelimeleri doğru seçenekler ile tamamla.</p>
-            </div>
+            <p>Eksik kelimeleri doğru seçenekler ile tamamla.</p>
             <a href="cümleler.php">Çalışmaya başla</a>
         </section>
     </main>

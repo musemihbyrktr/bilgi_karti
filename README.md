@@ -34,7 +34,6 @@ bilgi_karti/
 - `<main class="ana-sayfa">` içinde iki `<section class="bölüm">` kartı bulunur:
   - **Kelime çalışması** → `kelimeler.php` bağlantısı
   - **Cümle tamamlama** → `cümleler.php` bağlantısı
-- Her karttaki açıklama metinleri `<div class="kart-metin">` içinde tutularak iki kartın butonları aynı yatay hizada dengelenir.
 
 ### 2. `kelimeler.php` (Kelime Çalışması)
 - **Veri Yapısı:** 32 elemanlı iki paralel dizi kullanılır:
@@ -43,7 +42,7 @@ bilgi_karti/
 - **Durum Yönetimi (`POST`):** HTTP durumsuz olduğu için mevcut soru sırası (`$sira`) ve doğru sayısı (`$dogruSayisi`) form içindeki gizli alanlarla (`<input type="hidden">`) sunucuya taşınır.
 - **Akış ve Kontrol:**
   - `isset($_POST["sonraki"])` ile sonraki kelimeye geçilir (`$sira++`).
-  - `isset($_POST["cevap"]) && $_POST["cevap"] != "" && $sira < count($ingilizce)` kontrolü ile girilen cevap `$turkce[$sira]` ile karşılaştırılır; `.dogru` veya `.yanlis` sınıfıyla geri bildirim gösterilir.
+  - `isset($_POST["cevap"]) && trim($_POST["cevap"]) != "" && $sira < count($ingilizce)` kontrolü ile girilen cevap `trim()` ile boşluklardan temizlenir, büyük/küçük harf farkı gözetilmeden (`mb_strtolower()`) `$turkce[$sira]` ile karşılaştırılır; `.dogru` veya `.yanlis` sınıfıyla geri bildirim gösterilir.
   - Kontrol sonrası form, `Sonraki kelime` butonunu içeren ikinci `<form method="post">` bloğuna döner.
   - `$sira < count($ingilizce)` koşulu sağlanmadığında (32. kelime bitince) dizi taşması oluşmadan **TEST TAMAMLANDI / Tebrikler!** bitiş ekranı ve **Yeniden başla** butonu gösterilir.
 
@@ -72,7 +71,7 @@ bilgi_karti/
 | Kart kenarlıkları | `#bed2c9` |
 | Başlıklar (`h2`, `h3`, `.cümle-kart h1`) | `#0c3c3a` |
 | Butonlar ve vurgu rengi | `#0a6b64` (hover: `#085650`) |
-| Doğru / Yanlış / Uyarı rozetleri | `#d8f3e5` / `#fce5df` / `#fff1cc` |
+| Doğru / Yanlış rozetleri | `#d8f3e5` / `#fce5df` |
 
 - **Yerleşim Yaklaşımı:** Temel CSS özellikleri (`display: inline-block`, `vertical-align: top`, `text-align`, `margin`, `padding`, `min-height`, `max-width`) ile tüm sayfalar sade ve düzenli şekilde konumlandırılmıştır.
 
